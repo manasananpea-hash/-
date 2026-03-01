@@ -1,0 +1,5 @@
+{
+  "name": "Rental Invoice Manager",
+  "description": "Application for managing rental invoices, reading meter values via AI, and generating PDF bills for 7 rental units.",
+  "requestFramePermissions": ["camera"]
+}
